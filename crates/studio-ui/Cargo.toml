@@ -1,0 +1,18 @@
+[package]
+name = "studio-ui"
+version = "0.1.0"
+edition = "2021"
+description = "GPUI window for Music Studio. Draws the first screen and does not run the model."
+license = "Apache-2.0"
+
+[dependencies]
+cpal = "0.15"
+gpui = "0.3"
+gpui_platform = { version = "0.3", features = ["font-kit", "wayland", "x11", "runtime_shaders"] }
+serde_json = "1"
+studio-core = { path = "../studio-core" }
+studio-infer = { path = "../studio-infer" }
+
+[dev-dependencies]
+serde_json = "1"
+studio-core = { path = "../studio-core" }

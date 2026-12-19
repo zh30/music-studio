@@ -1,0 +1,10 @@
+[package]
+name = "studio-infer"
+version = "0.1.0"
+edition = "2021"
+description = "Inference process for Music Studio. Talks to the acemusic service and does not link a model runtime."
+license = "Apache-2.0"
+
+[dependencies]
+serde_json = "1"
+studio-core = { path = "../studio-core" }
